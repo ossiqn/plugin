@@ -1,0 +1,18 @@
+name: AuraNefes
+version: 2.0.0
+main: tr.auraNefes.Main
+api-version: 1.19
+author: AuraNefes
+description: Görsel efekt odaklı aura, kombo ve ultimate savaş eklentisi.
+
+commands:
+  aura:
+    description: Aura stili seçmek ve bilgi almak için kullanılır.
+    usage: /aura sec <ates|su|yilan|yildirim> | /aura bilgi
+    permission: auranefes.use
+    aliases: [nefes]
+
+permissions:
+  auranefes.use:
+    description: Aura komutlarını kullanma izni.
+    default: true
